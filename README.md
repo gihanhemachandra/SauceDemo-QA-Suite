@@ -1,0 +1,39 @@
+# SauceDemo-QA-Suite
+
+Manual and automated testing practice on [SauceDemo](https://www.saucedemo.com/)
+(Swag Labs), a demo e-commerce site made for practising testing. I am learning
+software QA from scratch, and this repo is where the work lands as I learn it.
+
+## What is in here
+
+| Folder / file | What it is |
+|---|---|
+| `test-cases/login-test-cases.md` | 5 manual login test cases (TC_LOGIN_01–05): valid login, wrong password, blank fields, short password, locked-out user |
+| `tests/saucedemo-login.spec.js` | Playwright (JavaScript) automation for TC_LOGIN_01 and TC_LOGIN_02 |
+
+## Execution status — honest version
+
+The test cases are written. They have **not been run yet**, so there are no
+Pass/Fail results in this repo and no bug reports yet. `Actual Result` and
+`Status` in the test-case file are blank on purpose — they get filled in only
+after a real run on saucedemo.com.
+
+## How to run the Playwright tests
+
+```bash
+npm install @playwright/test
+npx playwright install chromium
+npx playwright test tests/saucedemo-login.spec.js
+```
+
+## What comes next
+
+- Run the 5 login cases, record the results, and file a bug report for
+  anything that fails.
+- Cart and checkout test cases (the next 10 of the 25-case set).
+- More Playwright coverage as I learn it, and a Jira board for the bugs found.
+
+## Note
+
+Learning project. SauceDemo / Swag Labs is a demo site by Sauce Labs, not
+affiliated with this repo.
