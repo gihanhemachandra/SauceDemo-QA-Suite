@@ -9,13 +9,18 @@ software QA from scratch, and this repo is where the work lands as I learn it.
 | Folder / file | What it is |
 |---|---|
 | `test-cases/login-test-cases.md` | 5 manual login test cases (TC_LOGIN_01–05): valid login, wrong password, blank fields, short password, locked-out user |
+| `test-cases/checkout-test-cases.md` | 5 manual checkout test cases (TC_CHECKOUT_01–05): valid checkout, empty first name, empty postal code, cancel, Back Home |
+| `test-cases/cart-test-cases.md` | 5 manual cart test cases (TC_CART_01–05): add one item, add two items, remove from Products page, remove from Cart page, Continue Shopping |
+| `test-cases/inventory-test-cases.md` | 5 manual inventory test cases (TC_INV_01–05): A–Z sort, Z–A sort, price low to high, price high to low, product detail |
 | `tests/saucedemo-login.spec.js` | Playwright (JavaScript) automation for TC_LOGIN_01 and TC_LOGIN_02 |
+| `tests/saucedemo-cart.spec.js` | Playwright (JavaScript) automation for TC_CART_01 |
+| `tests/saucedemo-checkout.spec.js` | Playwright (JavaScript) automation for TC_CHECKOUT_01 |
 
 ## Execution status — honest version
 
 The test cases are written. They have **not been run yet**, so there are no
 Pass/Fail results in this repo and no bug reports yet. `Actual Result` and
-`Status` in the test-case file are blank on purpose — they get filled in only
+`Status` in the test-case files are blank on purpose — they get filled in only
 after a real run on saucedemo.com.
 
 ## How to run the Playwright tests
@@ -23,15 +28,15 @@ after a real run on saucedemo.com.
 ```bash
 npm install @playwright/test
 npx playwright install chromium
-npx playwright test tests/saucedemo-login.spec.js
+npx playwright test
 ```
 
 ## What comes next
 
-- Run the 5 login cases, record the results, and file a bug report for
+- Run the 20 manual cases, record the results, and file a bug report for
   anything that fails.
-- Cart and checkout test cases (the next 10 of the 25-case set).
-- More Playwright coverage as I learn it, and a Jira board for the bugs found.
+- Run the Playwright tests and record what actually happens.
+- A Jira board for the bugs found.
 
 ## Note
 
