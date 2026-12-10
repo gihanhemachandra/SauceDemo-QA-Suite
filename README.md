@@ -1,4 +1,6 @@
 # SauceDemo-QA-Suite
+[![Playwright Tests](https://github.com/gihanhemachandra/SauceDemo-QA-Suite/actions/workflows/tests.yml/badge.svg)](https://github.com/gihanhemachandra/SauceDemo-QA-Suite/actions/workflows/tests.yml)
+
 
 Manual and automated testing practice on [SauceDemo](https://www.saucedemo.com/)
 (Swag Labs), a demo e-commerce site made for practising testing. I am learning
